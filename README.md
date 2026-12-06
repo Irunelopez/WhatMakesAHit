@@ -2,7 +2,7 @@
 
 Visual analytics project exploring which factors drive a song's popularity on Spotify. We train a machine learning model to predict whether a song will be a hit and use explainable AI (SHAP) to understand its predictions. The results are presented in an interactive Streamlit app.
 
-Final project for the Visual Analytics course at Universitat Pompeu Fabra (UPF), 2025–2026.
+Final project for the Visual Analytics course at Universitat Pompeu Fabra (UPF), 2026–2027.
 
 ## Questions
 
